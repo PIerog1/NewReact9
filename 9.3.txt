@@ -1,0 +1,1 @@
+B bo w a  sami szukamy elementów na stronie i sami zmieniamy ich zawartość tak robi się często w  JavaScript. Podejście B jest prawidłowe w React ponieważ korzysta ze stanu (useState) i pozwala Reactowi samodzielnie aktualizować widok Podejście A ręcznie zmienia DOM co nie idzie z podejściem w react

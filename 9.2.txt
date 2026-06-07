@@ -1,0 +1,5 @@
+w konsoli: 
+1: Start App
+2: Button: null
+
+na ekranie: nagłówek i przycisk

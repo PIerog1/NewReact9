@@ -1,0 +1,11 @@
+1.
+Render phase:
+React wywołuje funkcję komponentu 
+Oblicza jak powinien wyglądać interfejs użytkownika
+W tej fazie DOM nie jest jeszcze zaktualizowany
+
+Commit phase :
+React wprowadza zmiany do rzeczywistego DOM
+Następnie uruchamia efekty np useEffect, useLayoutEffect, componentDidMount, componentDidUpdate
+
+2. W comicie można w renderze nie
